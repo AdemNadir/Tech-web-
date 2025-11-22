@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechHub - Premium Tech Products</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/products.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header id="header">
+    <div class="container">
+      <div class="logo">
+        <h1>Tech<span>Hub</span></h1>
+      </div>
+      <div class="search-container">
+        <div class="search-bar">
+          <input type="text" id="search-input" placeholder="Search products...">
+          <button id="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+      </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#phones" class="nav-link">Phones</a></li>
+          <li><a href="#audio" class="nav-link">Audio</a></li>
+          <li><a href="#computers" class="nav-link">Computers</a></li>
+          <li><a href="#accessories" class="nav-link">Camera</a></li>
+        </ul>
+        <div class="theme-toggle">
+          <i class="fas fa-moon"></i>
+        </div>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>The future of tech is here</h1>
+          <p>Discover the latest innovations in phones, audio, and computing</p>
+          <div class="hero-buttons">
+            <a href="#featured" class="btn btn-primary">Explore Products</a>
+            <a href="#compare" class="btn btn-secondary">Compare Models</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="product-showcase">
+            <img src="https://images.pexels.com/photos/3779150/pexels-photo-3779150.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Latest smartphone">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured" id="featured">
+      <div class="container">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="product-slider">
+          <div class="product-cards" id="featured-products">
+            <!-- Products will be loaded here from JavaScript -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="category" id="phones">
+      <div class="container">
+        <h2 class="section-title">Smartphones</h2>
+        <p class="section-subtitle">Cutting-edge mobile technology</p>
+        <div class="product-grid" id="phone-products">
+          <!-- Phone products will be loaded here from JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <section class="category" id="audio">
+      <div class="container">
+        <h2 class="section-title">Audio Products</h2>
+        <p class="section-subtitle">Immersive sound experiences</p>
+        <div class="product-grid" id="audio-products">
+          <!-- Audio products will be loaded here from JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <section class="category" id="computers">
+      <div class="container">
+        <h2 class="section-title">Computers</h2>
+        <p class="section-subtitle">Power and performance</p>
+        <div class="product-grid" id="computer-products">
+          <!-- Computer products will be loaded here from JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-content">
+          <h2>Stay Updated</h2>
+          <p>Subscribe to our newsletter for the latest product releases and tech news</p>
+          <form id="newsletter-form">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Tech<span>Hub</span></h3>
+          <p>Your destination for premium tech products and accessories.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#phones">Phones</a></li>
+            <li><a href="#audio">Audio</a></li>
+            <li><a href="#computers">Computers</a></li>
+            <li><a href="#accessories">Accessories</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 TechHub. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" type="module"></script>
+</body>
+</html>

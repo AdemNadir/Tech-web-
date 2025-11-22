@@ -1,0 +1,233 @@
+/* Responsive styles */
+
+/* Large Desktop (1440px and up) */
+@media (min-width: 1440px) {
+  :root {
+    --container-padding: var(--spacing-4);
+  }
+  
+  .hero-content h1 {
+    font-size: 4rem;
+  }
+  
+  .product-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Desktop (1024px - 1439px) */
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+  
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .product-card {
+    flex: 0 0 280px;
+  }
+}
+
+/* Tablet (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hero .container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .hero-content {
+    max-width: 100%;
+    margin-bottom: var(--spacing-3);
+  }
+  
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-buttons {
+    justify-content: center;
+  }
+  
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .product-card {
+    flex: 0 0 250px;
+  }
+}
+
+/* Mobile (480px - 767px) */
+@media (min-width: 480px) and (max-width: 767px) {
+  header .container {
+    padding: var(--spacing-1);
+  }
+  
+  .search-container {
+    margin: 0 var(--spacing-1);
+  }
+  
+  .nav-links {
+    position: fixed;
+    top: 4rem;
+    left: 0;
+    right: 0;
+    background-color: var(--bg-primary);
+    flex-direction: column;
+    align-items: center;
+    padding: var(--spacing-2);
+    box-shadow: 0 5px 10px var(--shadow-color);
+    transform: translateY(-150%);
+    transition: transform var(--transition-normal);
+    z-index: var(--z-fixed);
+  }
+  
+  .nav-links.active {
+    transform: translateY(0);
+  }
+  
+  .hamburger {
+    display: flex;
+  }
+  
+  .hero .container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .hero-content {
+    max-width: 100%;
+    margin-bottom: var(--spacing-3);
+  }
+  
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  
+  .hero-buttons {
+    justify-content: center;
+  }
+  
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-4);
+  }
+  
+  .newsletter form {
+    flex-direction: column;
+  }
+  
+  .product-card {
+    flex: 0 0 calc(100% - var(--spacing-2));
+  }
+  
+  section {
+    padding: var(--spacing-4) 0;
+  }
+}
+
+/* Small Mobile (up to 479px) */
+@media (max-width: 479px) {
+  :root {
+    --container-padding: var(--spacing-1);
+  }
+  
+  header .container {
+    padding: var(--spacing-1);
+  }
+  
+  .logo h1 {
+    font-size: 1.25rem;
+  }
+  
+  .search-container {
+    margin: 0 var(--spacing-1);
+    max-width: 150px;
+  }
+  
+  .nav-links {
+    position: fixed;
+    top: 4rem;
+    left: 0;
+    right: 0;
+    background-color: var(--bg-primary);
+    flex-direction: column;
+    align-items: center;
+    padding: var(--spacing-2);
+    box-shadow: 0 5px 10px var(--shadow-color);
+    transform: translateY(-150%);
+    transition: transform var(--transition-normal);
+    z-index: var(--z-fixed);
+  }
+  
+  .nav-links.active {
+    transform: translateY(0);
+  }
+  
+  .hamburger {
+    display: flex;
+  }
+  
+  .hero .container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .hero-content {
+    max-width: 100%;
+    margin-bottom: var(--spacing-3);
+  }
+  
+  .hero-content h1 {
+    font-size: 1.75rem;
+  }
+  
+  .hero-content p {
+    font-size: 1rem;
+  }
+  
+  .hero-buttons {
+    justify-content: center;
+    flex-direction: column;
+    gap: var(--spacing-1);
+  }
+  
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-4);
+  }
+  
+  .newsletter form {
+    flex-direction: column;
+  }
+  
+  .product-card {
+    flex: 0 0 calc(100% - var(--spacing-2));
+  }
+  
+  section {
+    padding: var(--spacing-3) 0;
+  }
+  
+  .section-title {
+    font-size: 1.5rem;
+  }
+  
+  .product-grid-item:nth-child(n+4) {
+    display: none;
+  }
+}

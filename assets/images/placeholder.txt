@@ -1,0 +1,1 @@
+This directory will store project images if needed, but we're using external images for this project.
